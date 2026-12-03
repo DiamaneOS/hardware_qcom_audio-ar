@@ -47,6 +47,7 @@
 
 #include "PalDefs.h"
 #include <AudioExtn.h>
+#include <memory>
 #include <mutex>
 #include <map>
 #include <unordered_map>

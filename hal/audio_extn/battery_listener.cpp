@@ -37,6 +37,9 @@
 #include <aidl/android/hardware/health/IHealth.h>
 #include <aidl/android/hardware/health/IHealthInfoCallback.h>
 #include <aidl/android/hardware/health/BnHealthInfoCallback.h>
+#include <functional>
+#include <memory>
+#include <mutex>
 #include <thread>
 #include "battery_listener.h"
 

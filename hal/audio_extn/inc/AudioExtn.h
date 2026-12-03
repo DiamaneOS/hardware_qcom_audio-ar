@@ -42,6 +42,7 @@
 #include <log/log.h>
 #include "battery_listener.h"
 #define DEFAULT_OUTPUT_SAMPLING_RATE 48000
+#include <memory>
 #include <mutex>
 
 typedef void (*batt_listener_init_t)(battery_status_change_fn_t);
